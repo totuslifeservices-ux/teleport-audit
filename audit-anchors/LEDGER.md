@@ -140,3 +140,4 @@ ots verify audit-anchors/<date>.ots
 | 2026-12-11 | `da5f8b98e48dc877cc7c69a3148a22ec54ba1ec5ca021d364a0fb5bb84eeaf48` | 2026-12-10T08:57:41.269Z | `2026-12-11.ots` | `ots verify audit-anchors/2026-12-11.ots` |
 | 2026-12-12 | `da5f8b98e48dc877cc7c69a3148a22ec54ba1ec5ca021d364a0fb5bb84eeaf48` | 2026-12-10T16:57:41.269Z | `2026-12-12.ots` | `ots verify audit-anchors/2026-12-12.ots` |
 | 2026-12-13 | `da5f8b98e48dc877cc7c69a3148a22ec54ba1ec5ca021d364a0fb5bb84eeaf48` | 2026-12-10T16:57:41.269Z | `2026-12-13.ots` | `ots verify audit-anchors/2026-12-13.ots` |
+| 2026-12-14 | `ac0a6100fba96851e277047c102da829f8f3fa789095bdcbdec9501d13234640` | 2026-12-14T16:42:37.597Z | `2026-12-14.ots` | `ots verify audit-anchors/2026-12-14.ots` |
